@@ -1,6 +1,6 @@
 # 🌿 Green Framework
 
-**Green** is a lightweight, modern PHP framework built with PHP 8.2+ features, focusing on simplicity, speed, and developer experience. It leverages **PHP Attributes** for routing and follows a **Table Gateway** architecture.
+**Green** is a lightweight, modern PHP framework focused on simplicity, speed, and developer experience. It leverages **PHP Attributes** for routing and follows a **Table Gateway** architecture.
 
 > **Note:** This repository contains the **application skeleton**. The core framework engine is located at [YasserElgammal/green-core](https://github.com/YasserElgammal/green-core).
 
@@ -83,7 +83,7 @@ The framework is divided into several powerful subsystems. Please refer to the *
 
 ## 🛠 Features at a Glance
 
-- ✅ **PHP 8.2+ Attributes**: No more clunky routing files.
+- ✅ **PHP Attributes**: No more clunky routing files.
 - ✅ **Named Routes**: Generate URLs with `route()` from named Route attributes.
 - ✅ **Signals, Cache & Policies**: Core providers expose signal(), cache(), and authorizer().
 - ✅ **Table Gateway**: Clean separation of state (Model) and logic (Table).
